@@ -53,3 +53,7 @@
 [submodule "hubverse"]
 	path = hubverse
 	url = https://github.com/hubverse-org/hubverse
+[submodule "zoltr"]
+	path = zoltr
+	url = https://github.com/reichlab/zoltr
+	branch = v1.0.2
